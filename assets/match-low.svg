@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="182" viewBox="0 0 680 182" role="img" aria-labelledby="t d">
+<title id="t">Identification scenario</title><desc id="d">Candidate A scores 0.38, candidate B scores 0.34. The gap is 0.04. No match.</desc>
+<rect width="680" height="182" rx="12" fill="#131625"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="24" y="34" fill="#c3bbe9" font-size="23" font-weight="600">No match</text><text x="646" y="33" text-anchor="end" font-size="18" fill="#d9d4dd">Gap 0.04</text>
+<rect x="273.2" y="53" width="139.8" height="84" fill="#a98c68" opacity=".12"/>
+<g stroke="#a49cb2" stroke-dasharray="3 4"><path d="M273.2 51V143"/><path d="M413 51V143"/></g>
+<text x="24" y="85" fill="#e0dfe8" font-size="17">A · 0.38</text><path d="M180 80H646" stroke="#414153" stroke-width="2"/><path d="M180 80H254.6" stroke="#c3bbe9" stroke-width="4"/><circle cx="254.6" cy="80" r="7" fill="#c3bbe9" stroke="#121322" stroke-width="2"/><text x="24" y="118" fill="#e0dfe8" font-size="17">B · 0.34</text><path d="M180 113H646" stroke="#414153" stroke-width="2"/><path d="M180 113H217.3" stroke="#c3bbe9" stroke-width="4"/><circle cx="217.3" cy="113" r="7" fill="#c3bbe9" stroke="#121322" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#c6c2d1"><text x="273.2" y="164">0.40 review</text><text x="413" y="164">0.55 accept</text></g>
+</g></svg>
