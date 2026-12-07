@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Angesom Zeru — Software engineering</title>
+  <desc id="desc">Ivory lettering on deep green with a drafting-grid illustration of Angesom's AZ monogram. Backend systems and applied AI.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".25" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102b28"/><stop offset="1" stop-color="#102421"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 H 0 V 20" fill="none" stroke="#537a6a" stroke-width="1" opacity=".32"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M-1 1 1-1 M0 6 6 0 M5 7 7 5" stroke="#d6b982" stroke-width=".7" opacity=".38"/>
+    </pattern>
+    <path id="a" fill-rule="evenodd" d="M0 122 51 0h30l50 122H99l-10-26H42l-10 26Zm51-50h29L66 33Z"/>
+    <path id="z" d="M134 0h105v22l-68 75h69v25H130v-22l68-75h-64Z"/>
+    <clipPath id="plate"><path d="M650 0h310v240H584Z"/></clipPath>
+  </defs>
+  <rect width="960" height="240" rx="12" fill="url(#paper)"/>
+  <g clip-path="url(#plate)">
+    <path d="M650 0h310v240H584Z" fill="#17352e"/>
+    <rect x="570" width="390" height="240" fill="url(#grid)"/>
+    <path d="M646 0 581 240 M621 162h313 M646 64h287" fill="none" stroke="#8dac8f" opacity=".38" stroke-dasharray="4 7"/>
+    <g transform="translate(663 58) skewX(-8)">
+      <g transform="translate(8 9)" fill="#293d32" stroke="#9e9c72"><use href="#a"/><use href="#z"/></g>
+      <g transform="translate(4 5)" fill="#385046" stroke="#99a18a"><use href="#a"/><use href="#z"/></g>
+      <g fill="#1b3931" stroke="#efd197" stroke-width="1.8"><use href="#a"/><use href="#z"/></g>
+      <g fill="url(#hatch)"><use href="#a"/><use href="#z"/></g>
+    </g>
+    <g fill="none" stroke="#edb75e" stroke-width="1.5">
+      <path d="M637 51v12m-6-6h12m269 125v12m-6-6h12"/>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <path d="M42 53h24" stroke="#f3be69" stroke-width="3"/>
+    <text x="76" y="58" fill="#c5dccb" font-weight="600" font-size="15" letter-spacing="2.6">SOFTWARE ENGINEERING</text>
+    <text x="39" y="132" fill="#fbf7e9" font-size="70" font-weight="700" letter-spacing="-2.7">Angesom Zeru</text>
+    <text x="43" y="182" fill="#d7e9dc" font-size="24">Backend systems <tspan fill="#eaba6c">/</tspan> Applied AI</text>
+  </g>
+</svg>
